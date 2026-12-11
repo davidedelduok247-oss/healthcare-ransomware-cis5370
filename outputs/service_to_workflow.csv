@@ -1,0 +1,8 @@
+service,Ambulance diversion,Appointment / procedure cancellations,Delays in care,Other,Reduced services,Total incidents
+Network-wide,2,3,1,3,1,8
+"Imaging (radiology, PACS)",1,1,1,0,1,3
+EHR / medical records,0,1,1,1,0,3
+Phones / email / communications,0,0,0,2,0,2
+Other,0,0,0,1,1,2
+Laboratory,0,0,1,0,0,1
+Scheduling / patient portal,0,0,0,1,0,1

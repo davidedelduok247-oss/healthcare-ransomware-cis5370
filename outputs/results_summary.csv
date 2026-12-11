@@ -1,0 +1,10 @@
+question,value,incidents,out_of
+effect_on_care,Reported,11,24
+effect_on_care,Reported absent,5,24
+effect_on_care,Not reported,8,24
+workaround,Reported,14,24
+workaround,Not reported,10,24
+recovery,Operations resumed,0,24
+recovery,Technical restoration,5,24
+recovery,Ongoing limitations,8,24
+recovery,Not reported,11,24

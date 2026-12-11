@@ -1,0 +1,25 @@
+incident_id,year,organization,rows_coded,effect_on_care,workaround,recovery
+0a58bf26-77e9-57c4-afc0-6d0b8f44b657,2020,Alamance Skin Center,1,Reported,Reported,Ongoing limitations
+8c8bbe06-c660-52ef-a1ce-dcbd703d2d80,2020,Dickingson County Healthcare System,2,Reported absent,Reported,Technical restoration
+8134faf2-eaa6-50ab-a694-0ede1aa40e94,2020,Jordan Health Center,1,Reported absent,Reported,Not reported
+5a1f10bd-0e27-5160-9603-fc3c7c85d492,2020,Muskingum Valley Health Centers,1,Not reported,Not reported,Not reported
+0d33d1d1-93b3-5718-a636-1ad3d624c3b1,2020,Sky Lakes Medical Center,6,Reported,Reported,Technical restoration
+185e8dd6-991e-54bc-976b-51b38cdc95c6,2020,Valley Health System,1,Reported absent,Reported,Ongoing limitations
+be725069-3053-53fb-92b4-4a55c8a741ff,2021,Altona Clinic,1,Reported,Reported,Not reported
+3fd94ece-1c20-589c-84c7-89e98f469c62,2021,Barlow Respiratory Hospital,1,Reported absent,Reported,Not reported
+0a4acd88-393b-5613-8f83-6d8baab57cc7,2021,Clinical Hospital No.1 CF Witting,1,Reported absent,Not reported,Not reported
+1fbe975f-0fd6-5416-a686-1ab7adfaa5d8,2021,Memorial Health System,4,Reported,Reported,Ongoing limitations
+cde24666-afbd-5f4f-ba05-ce4bf5cc8552,2021,Suncoast Skin Solutions,1,Not reported,Not reported,Not reported
+c211f5b3-cac4-555c-8664-bfcfa7d3c4df,2021,Victory Health Partners,1,Not reported,Not reported,Not reported
+f3ebaca0-3852-5c94-95ad-0c1a0521a160,2022,Ascension St. Vincent's Coastal Cardiology,1,Not reported,Not reported,Ongoing limitations
+bdfb0515-f74f-561e-85fc-5b5a31ad3035,2022,Goodman Campbell Brain & Spine,2,Reported,Reported,Ongoing limitations
+4ea67ce8-2da0-5cf0-b3f2-d6c7a5097575,2022,Hospital for Sick Children,6,Reported,Reported,Technical restoration
+6b1dc55a-b742-57a2-b486-fcaca81bb132,2022,OakBend Medical Center,2,Reported,Reported,Ongoing limitations
+24a436e5-3906-53e5-a7e4-72b54644c76b,2022,Virginia Mason Franciscan Health (part of CommonSpirit Health),2,Reported,Reported,Technical restoration
+dce89301-2f70-5be0-85c1-48bcf96eec42,2022,Yuma Regional Medical Center,1,Not reported,Not reported,Not reported
+fd186aef-52c5-5fd3-8a8b-0a7aaa69fcd1,2023,Fairfax Oral and Maxillofacial Surgery,1,Not reported,Not reported,Not reported
+3f6dece3-52cf-5c1a-b303-20aa047d95f7,2023,Hampton-Newport News CSB,1,Not reported,Not reported,Not reported
+0395a37f-ff4a-59fb-ac03-376b065b9937,2023,Katholische Hospitalvereinigung Ostwestfalen,1,Reported,Reported,Ongoing limitations
+95cbd9a6-5b5c-5a78-a7b9-eed31acb0611,2023,Manchester Memorial and Rockville General Hospital,2,Reported,Not reported,Technical restoration
+e22c9142-03fe-5f9d-96df-21c9bf4d35ef,2023,Proliance Surgeons,1,Not reported,Not reported,Not reported
+b93ce527-3dee-528b-8d74-fc16d6a28f4e,2023,TransForm Shared Service Organization,2,Reported,Reported,Ongoing limitations
