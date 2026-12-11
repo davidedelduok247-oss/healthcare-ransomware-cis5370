@@ -84,7 +84,7 @@ Two team members independently coded the same 6 incidents. They agreed that all 
 | Member | Contributions |
 |---|---|
 | David Edelduok | Threat model, exclusion log, coding of 6 incidents, cross-check coding, disagreement log, coding guide v2, report sections 3, 4, 6 and 9 |
-| Jose Isaza | Selection notebook and scripts, coding of 6 incidents, demo, results analysis |
+| Jorge Isaza | Selection notebook and scripts, coding of 6 incidents, demo, results analysis |
 | Marcus Ragoobar | Cross-check coding, coding of 6 incidents, motivation, findings, limitations, report assembly |
 
 ## Data source
